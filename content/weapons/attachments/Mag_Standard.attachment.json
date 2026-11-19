@@ -1,0 +1,8 @@
+{
+  "schema": "fpssandbox.attachment/1",
+  "id": "ast_23c2b0d450f40b697075e0f9071b7ba9",
+  "displayName": "Standard Mag",
+  "description": "Factory capacity.",
+  "slot": "magazine",
+  "modifiers": []
+}

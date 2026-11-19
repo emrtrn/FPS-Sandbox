@@ -1,0 +1,12 @@
+{
+  "schema": "fpssandbox.attachment/1",
+  "id": "ast_0882750d2b8b1f792ecbfd4607e828af",
+  "displayName": "Vertical Foregrip",
+  "description": "A firm hold that steadies sustained fire.",
+  "slot": "underbarrel",
+  "modifiers": [
+    { "stat": "recoilVertical", "op": "multiply", "value": 0.9 },
+    { "stat": "recoilHorizontal", "op": "multiply", "value": 0.84 },
+    { "stat": "mobility", "op": "multiply", "value": 0.985 }
+  ]
+}

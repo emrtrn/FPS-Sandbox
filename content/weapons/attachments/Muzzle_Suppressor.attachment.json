@@ -1,0 +1,14 @@
+{
+  "schema": "fpssandbox.attachment/1",
+  "id": "ast_a31bb619c96de89f1e826730463af87a",
+  "displayName": "Suppressor",
+  "description": "Quiet report and a hidden flash. Enemies hear you late.",
+  "slot": "muzzle",
+  "modifiers": [
+    { "stat": "rangeNear", "op": "multiply", "value": 0.92 },
+    { "stat": "rangeFar", "op": "multiply", "value": 0.92 },
+    { "stat": "adsTime", "op": "multiply", "value": 1.05 },
+    { "stat": "muzzleFlash", "op": "multiply", "value": 0.22 }
+  ],
+  "traits": ["suppressed"]
+}

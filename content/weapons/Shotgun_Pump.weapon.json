@@ -1,0 +1,34 @@
+{
+  "schema": "fpssandbox.weapon/1",
+  "id": "ast_43b94302998e9d2474a8263fa6db1c7a",
+  "displayName": "Pump Shotgun",
+  "weaponClass": "shotgun",
+  "fireMode": "semi",
+  "feed": "single",
+  "singleLoad": { "start": 0.45, "perRound": 0.5, "end": 0.45 },
+  "reserveFollowsMagazine": false,
+  "stats": {
+    "damageNear": 23, "damageFar": 7, "rangeNear": 7, "rangeFar": 17,
+    "headMultiplier": 1.2, "limbMultiplier": 0.9,
+    "fireRate": 72, "pellets": 9, "magazine": 6, "reserve": 30,
+    "reloadTime": 2.6, "reloadEmptyTime": 2.6,
+    "adsTime": 0.25, "sprintOutTime": 0.2, "zoom": 1.14,
+    "hipSpreadStill": 2.7, "hipSpreadMoving": 3.6, "adsSpread": 2.1,
+    "recoilVertical": 5.4, "recoilHorizontal": 1.5, "recoilRecovery": 4.5,
+    "mobility": 0.98, "adsMoveSpeed": 1, "muzzleFlash": 1.5
+  },
+  "feel": { "viewKick": 3, "recoilClimb": 0.35, "firstShotKick": 1, "cameraShake": 0.42, "impactImpulse": 6, "casing": "shell" },
+  "slots": [
+    { "slot": "optic", "options": [
+      { "attachment": "ast_48ab054ac78081f39f6afdbb3fe04a2f" },
+      { "attachment": "ast_4e3e0bc741263733a915150680b3aec0" }
+    ] },
+    { "slot": "magazine", "options": [
+      { "attachment": "ast_23c2b0d450f40b697075e0f9071b7ba9" },
+      { "attachment": "ast_389785a2585f206b00ce80f225a88161", "override": [
+        { "stat": "magazine", "op": "add", "value": 2 },
+        { "stat": "adsTime", "op": "multiply", "value": 1.04 }
+      ] }
+    ] }
+  ]
+}

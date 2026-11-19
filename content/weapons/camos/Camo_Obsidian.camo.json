@@ -1,0 +1,8 @@
+{
+  "schema": "fpssandbox.camo/1",
+  "id": "ast_87fd345848e40378102d7ed4f8043e15",
+  "displayName": "Obsidian",
+  "description": "Black glass with a slow ember glow in the cracks.",
+  "tier": 4,
+  "unlock": { "camoOnAllWeapons": "ast_560d45992abbd64c5bdb3339fc519a56" }
+}

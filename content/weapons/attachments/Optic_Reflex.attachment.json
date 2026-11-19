@@ -1,0 +1,8 @@
+{
+  "schema": "fpssandbox.attachment/1",
+  "id": "ast_4e3e0bc741263733a915150680b3aec0",
+  "displayName": "Reflex Sight",
+  "description": "Open red dot. Precise and quick.",
+  "slot": "optic",
+  "modifiers": []
+}

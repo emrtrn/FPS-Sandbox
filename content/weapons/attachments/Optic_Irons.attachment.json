@@ -1,0 +1,10 @@
+{
+  "schema": "fpssandbox.attachment/1",
+  "id": "ast_48ab054ac78081f39f6afdbb3fe04a2f",
+  "displayName": "Iron Sights",
+  "description": "Nothing between you and the target. Fastest to the eye.",
+  "slot": "optic",
+  "modifiers": [
+    { "stat": "adsTime", "op": "multiply", "value": 0.93 }
+  ]
+}

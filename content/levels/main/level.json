@@ -1,0 +1,30 @@
+{
+  "schema": "forge.level/1",
+  "id": "lvl_34cc1ce6238f744f88be6832c3d6bae2",
+  "settings": {
+    "cellSize": 128,
+    "wind": {
+      "directionDeg": 45,
+      "strength": 0.3,
+      "gust": 0.3
+    },
+    "viewDistance": 0,
+    "loadRange": 384,
+    "landmarkDistance": 0
+  },
+  "actors": [
+    {
+      "id": "act_651958edcc8a5a19f805a02affafe0de",
+      "name": "Exponential Height Fog",
+      "class": "ast_d01ad35f291add6b77e6eb9737e62b69",
+      "parent": null,
+      "spatiallyLoaded": true,
+      "transform": {
+        "p": [0, 0, 0],
+        "r": [0, 0, 0, 1],
+        "s": [1, 1, 1]
+      },
+      "overrides": {}
+    }
+  ]
+}

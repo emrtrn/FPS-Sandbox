@@ -1,0 +1,8 @@
+{
+  "schema": "fpssandbox.camo/1",
+  "id": "ast_560d45992abbd64c5bdb3339fc519a56",
+  "displayName": "Gold",
+  "description": "Polished gold with engraved scrollwork.",
+  "tier": 3,
+  "unlock": { "kills": 150, "headshots": 30 }
+}

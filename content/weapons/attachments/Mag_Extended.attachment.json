@@ -1,0 +1,14 @@
+{
+  "schema": "fpssandbox.attachment/1",
+  "id": "ast_389785a2585f206b00ce80f225a88161",
+  "displayName": "Extended Mag",
+  "description": "Half again as many rounds; a little slower to handle.",
+  "slot": "magazine",
+  "modifiers": [
+    { "stat": "magazine", "op": "multiply", "value": 1.5 },
+    { "stat": "reloadTime", "op": "multiply", "value": 1.1 },
+    { "stat": "reloadEmptyTime", "op": "multiply", "value": 1.1 },
+    { "stat": "adsTime", "op": "multiply", "value": 1.04 },
+    { "stat": "mobility", "op": "multiply", "value": 0.99 }
+  ]
+}

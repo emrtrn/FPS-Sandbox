@@ -1,0 +1,36 @@
+{
+  "schema": "fpssandbox.weapon/1",
+  "id": "ast_98acbcb8b3c35484d838d85798f96ab5",
+  "displayName": "Carbine",
+  "weaponClass": "assaultRifle",
+  "fireMode": "auto",
+  "feed": "magazine",
+  "reserveFollowsMagazine": true,
+  "stats": {
+    "damageNear": 31, "damageFar": 22, "rangeNear": 20, "rangeFar": 46,
+    "headMultiplier": 1.55, "limbMultiplier": 0.9,
+    "fireRate": 720, "pellets": 1, "magazine": 30, "reserve": 150,
+    "reloadTime": 2, "reloadEmptyTime": 2.4,
+    "adsTime": 0.23, "sprintOutTime": 0.19, "zoom": 1.34,
+    "hipSpreadStill": 1.5, "hipSpreadMoving": 5.2, "adsSpread": 0.05,
+    "recoilVertical": 1.05, "recoilHorizontal": 0.4, "recoilRecovery": 6.5,
+    "mobility": 1, "adsMoveSpeed": 1, "muzzleFlash": 1
+  },
+  "feel": { "viewKick": 1.35, "recoilClimb": 0.55, "firstShotKick": 1.3, "cameraShake": 0.11, "impactImpulse": 7, "casing": "rifle" },
+  "slots": [
+    { "slot": "optic", "options": [
+      { "attachment": "ast_4e3e0bc741263733a915150680b3aec0" },
+      { "attachment": "ast_48ab054ac78081f39f6afdbb3fe04a2f" }
+    ] },
+    { "slot": "muzzle", "allowEmpty": true, "options": [
+      { "attachment": "ast_a31bb619c96de89f1e826730463af87a" }
+    ] },
+    { "slot": "underbarrel", "allowEmpty": true, "options": [
+      { "attachment": "ast_0882750d2b8b1f792ecbfd4607e828af" }
+    ] },
+    { "slot": "magazine", "options": [
+      { "attachment": "ast_23c2b0d450f40b697075e0f9071b7ba9" },
+      { "attachment": "ast_389785a2585f206b00ce80f225a88161" }
+    ] }
+  ]
+}
