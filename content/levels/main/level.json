@@ -20,11 +20,192 @@
       "parent": null,
       "spatiallyLoaded": true,
       "transform": {
-        "p": [0, 0, 0],
-        "r": [0, 0, 0, 1],
-        "s": [1, 1, 1]
+        "p": [
+          0,
+          0,
+          0
+        ],
+        "r": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "s": [
+          1,
+          1,
+          1
+        ]
       },
       "overrides": {}
+    },
+    {
+      "id": "act_b2bc7613de278eda86fc46d58b4aa9ac",
+      "name": "Player Start",
+      "class": null,
+      "parent": null,
+      "spatiallyLoaded": false,
+      "transform": {
+        "p": [
+          0,
+          0.025,
+          3
+        ],
+        "r": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "s": [
+          1,
+          1,
+          1
+        ]
+      },
+      "components": {
+        "playerStart": {
+          "type": "forge.playerStart@1",
+          "parent": null
+        }
+      }
+    },
+    {
+      "id": "act_aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "name": "Training Floor",
+      "class": null,
+      "parent": null,
+      "spatiallyLoaded": false,
+      "transform": {
+        "p": [
+          0,
+          -0.25,
+          -3
+        ],
+        "r": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "s": [
+          48,
+          1,
+          48
+        ]
+      },
+      "components": {
+        "shape": {
+          "type": "forge.shape@2",
+          "parent": null,
+          "primitive": "cube",
+          "color": "#656b70"
+        }
+      }
+    },
+    {
+      "id": "act_bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "name": "North Wall",
+      "class": null,
+      "parent": null,
+      "spatiallyLoaded": false,
+      "transform": {
+        "p": [
+          0,
+          1.75,
+          -12
+        ],
+        "r": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "s": [
+          48,
+          7,
+          1
+        ]
+      },
+      "components": {
+        "shape": {
+          "type": "forge.shape@2",
+          "parent": null,
+          "primitive": "cube",
+          "color": "#475661"
+        }
+      }
+    },
+    {
+      "id": "act_cccccccccccccccccccccccccccccccc",
+      "name": "Target Board",
+      "class": null,
+      "parent": null,
+      "spatiallyLoaded": false,
+      "transform": {
+        "p": [
+          0,
+          1.4,
+          -6
+        ],
+        "r": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "s": [
+          1.2,
+          2.8,
+          0.4
+        ]
+      },
+      "components": {
+        "shape": {
+          "type": "forge.shape@2",
+          "parent": null,
+          "primitive": "cube",
+          "color": "#e0a04e"
+        },
+        "target": {
+          "type": "forge.targetPoint@1",
+          "parent": null,
+          "tag": "training"
+        }
+      }
+    },
+    {
+      "id": "act_dddddddddddddddddddddddddddddddd",
+      "name": "Low Passage",
+      "class": null,
+      "parent": null,
+      "spatiallyLoaded": false,
+      "transform": {
+        "p": [
+          3.5,
+          1.5,
+          -3
+        ],
+        "r": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "s": [
+          6,
+          0.6,
+          8
+        ]
+      },
+      "components": {
+        "shape": {
+          "type": "forge.shape@2",
+          "parent": null,
+          "primitive": "cube",
+          "color": "#3b6d64"
+        }
+      }
     }
   ]
 }

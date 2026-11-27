@@ -2,19 +2,5 @@
   "schema": "forge.levelCell/1",
   "level": "lvl_34cc1ce6238f744f88be6832c3d6bae2",
   "cell": "0_0",
-  "actors": [
-    {
-      "id": "act_b2bc7613de278eda86fc46d58b4aa9ac",
-      "name": "Player Start",
-      "class": null,
-      "parent": null,
-      "spatiallyLoaded": true,
-      "transform": {
-        "p": [0, 0, 0],
-        "r": [0, 0, 0, 1],
-        "s": [1, 1, 1]
-      },
-      "components": {}
-    }
-  ]
+  "actors": []
 }
