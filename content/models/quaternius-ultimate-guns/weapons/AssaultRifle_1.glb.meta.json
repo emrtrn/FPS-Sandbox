@@ -1,0 +1,16 @@
+{
+  "schema": "forge.assetMeta/1",
+  "id": "ast_395f01a488d85af88d7733c0ae28fa8c",
+  "type": "forge.model@2",
+  "license": "CC0-1.0",
+  "source": {
+    "origin": "Ultimate Gun Pack (July 2019) / Blends/AssaultRifle_1.blend",
+    "author": "Quaternius",
+    "url": "https://quaternius.com/packs/ultimategun.html"
+  },
+  "import": {
+    "optimize": {
+      "enabled": false
+    }
+  }
+}

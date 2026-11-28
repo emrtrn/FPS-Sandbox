@@ -1,0 +1,16 @@
+{
+  "schema": "forge.assetMeta/1",
+  "id": "ast_1a4098ab0ee25552a05aa0a2e2772859",
+  "type": "forge.model@2",
+  "license": "CC0-1.0",
+  "source": {
+    "origin": "Ultimate Gun Pack (July 2019) / Blends/Pistol_3.blend",
+    "author": "Quaternius",
+    "url": "https://quaternius.com/packs/ultimategun.html"
+  },
+  "import": {
+    "optimize": {
+      "enabled": false
+    }
+  }
+}

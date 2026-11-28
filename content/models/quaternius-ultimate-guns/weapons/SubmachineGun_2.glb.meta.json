@@ -1,0 +1,16 @@
+{
+  "schema": "forge.assetMeta/1",
+  "id": "ast_6668fe688d365463af274f506fa300ee",
+  "type": "forge.model@2",
+  "license": "CC0-1.0",
+  "source": {
+    "origin": "Ultimate Gun Pack (July 2019) / Blends/SubmachineGun_2.blend",
+    "author": "Quaternius",
+    "url": "https://quaternius.com/packs/ultimategun.html"
+  },
+  "import": {
+    "optimize": {
+      "enabled": false
+    }
+  }
+}

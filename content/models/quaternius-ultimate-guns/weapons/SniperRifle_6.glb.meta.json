@@ -1,0 +1,16 @@
+{
+  "schema": "forge.assetMeta/1",
+  "id": "ast_75bb3adda31a5985afe3db5e350a633e",
+  "type": "forge.model@2",
+  "license": "CC0-1.0",
+  "source": {
+    "origin": "Ultimate Gun Pack (July 2019) / Blends/SniperRifle_6.blend",
+    "author": "Quaternius",
+    "url": "https://quaternius.com/packs/ultimategun.html"
+  },
+  "import": {
+    "optimize": {
+      "enabled": false
+    }
+  }
+}

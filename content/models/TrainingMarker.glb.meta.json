@@ -1,0 +1,16 @@
+{
+  "schema": "forge.assetMeta/1",
+  "id": "ast_c4cbc2595121413bad221a0bda8bf50a",
+  "type": "forge.model@2",
+  "license": "LicenseRef-forge-project",
+  "source": {
+    "origin": "generated",
+    "author": "FPS Sandbox",
+    "url": ""
+  },
+  "import": {
+    "optimize": {
+      "enabled": false
+    }
+  }
+}

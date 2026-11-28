@@ -15,12 +15,14 @@ yapılır (§4).
 ## 2. Referans ve sınır
 
 - **Referans:** claude.ai'deki "GOLDEN HOUR — Solstice Hotel (Copy)" yapıtı.
-  Başka birinin oyunu. Kaynak kodu yok; tek, küçültülmüş bir paket
-  (three r180, WebGL, 2,8 MB, bütün geometri kodda üretiliyor).
-- **Ne alınır:** mekanikler, kurallar ve sayılar (bu belgedeki tablolar).
-- **Ne alınmaz:** kod, isimler (silah, harita, marka), harita yerleşimi,
-  görseller, metinler. Silah ve eklenti adları, harita ve görünüm bizim.
-- Yazardan izin ve kaynak gelirse bu sınır yeniden konuşulur.
+  Yapay zekâyla oyun yapanların birbirine örnek olsun diye paylaştığı bir
+  proje; örnek almak, esinlenmek ve kodundaki çözümleri kullanmak serbest.
+  Tek, küçültülmüş bir paket (three r180, WebGL, 2,8 MB, bütün geometri
+  kodda üretiliyor); okunabilir kaynak yok, çözümler paketten okunur.
+- **Ne alınır:** mekanikler, kurallar, sayılar (bu belgedeki tablolar) ve
+  kodun çözüm yolları (hareket, silah, özelleştirme).
+- **Oyunun kimliği bizim:** silah ve eklenti adları, harita, görünüm ve
+  metinler bu oyuna göre yazılır.
 
 ## 3. Mekanik envanteri (referanstan)
 
@@ -192,7 +194,7 @@ Her taş oynanabilir bir dilim; motor bağımlılıkları §5'teki numaralar.
 | M0 | Silah / eklenti / kamuflaj / loadout veri şeması, build çözücü, örnekler | — | ✅ 2026-11-19 |
 | M1 | Oyuncu: bakış, yürüme, koşu, zıplama, çömelme; greybox level; hitscan ile hedef mankenleri, hasar, şarjör / reload; nişangâh ve mermi sayacı | E1–E5, E10 (asgari), E13 | ⏳ Faz 6 |
 | M2 | Silah hissi: ADS, geri tepme, dağılma, view model, namlu alevi, iz, çarpma, ses, silah değiştirme; loadout'tan build | E6, E8, E9 | — |
-| M3 | İleri hareket: taktik koşu, kayma, yüzüstü, dalış, tırmanma, su | E2 | — |
+| M3 | İleri hareket: taktik koşu, kayma, yüzüstü, dalış, tırmanma, su; motorun hareket servisinin üstünde, Golden Hour'un çözümleri örnek | E2 | — |
 | M4 | Botlar: yol bulma, algı, savaş, takımlar, yeniden doğma, isim etiketleri | E7, E11 | — |
 | M5 | Maç: TDM 5'e 5, skor / süre, kill feed, skor tablosu, madalyalar, sonuç | E10, E12 | — |
 | M6 | Gunsmith ve ilerleme: build menüsü, kamuflaj kilitleri, rütbe / XP, kayıt | E10, E12 | — |
@@ -209,3 +211,9 @@ yürür, mankenleri vurur; mermi ve reload doğru; `forge check` ve motorun
   motorun yerel proje listesine kaydedildi. M0 bitti: `src/weapons/`.
   Referans incelendi, mekanik envanteri ve motor istekleri yazıldı. Uygulama
   Faz 6 kararlarını (D1–D5) bekliyor.
+- **2026-11-28:** Düz zeminde takılma (M1) motorda ele alınıyor: motor planı
+  Faz 6, "6b karakter hareketi" bölümü (v2.38). Play'in kapsül fırlatması
+  yerine Forge'un taşınmış çözücüsü aynı `CharacterMovementService`'in
+  arkasına bağlanacak; `src/player.ts` değişmez. Basamak 0,42 m bileşen
+  alanıyla verilecek. §2 düzeltildi: Golden Hour örnek olsun diye paylaşılmış
+  bir proje, çözümleri doğrudan örnek alınır.
