@@ -29,7 +29,7 @@ export const PlayerFeature = defineFeature({
         beginPlay() {
           const players = world.services.require(PlayerServiceKey);
           const actor = players.existing() ?? players.spawn({
-            components: { movement: { type: "forge.characterMovement@1", walkSpeed: 4.7, player: true } },
+            components: { movement: { type: "forge.characterMovement@1", walkSpeed: 4.7, maxStepHeight: 0.42, player: true } },
           });
           players.possess(actor.id);
           pawn = actor.id;
